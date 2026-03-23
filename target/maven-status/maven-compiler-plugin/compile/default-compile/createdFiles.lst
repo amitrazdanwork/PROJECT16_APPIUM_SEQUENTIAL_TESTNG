@@ -1,0 +1,11 @@
+com\qa\base\BaseTest.class
+com\qa\pages\LoginPage.class
+com\qa\utils\AppiumUtils.class
+com\qa\utils\Listeners.class
+com\qa\utils\ExcelUtil.class
+com\qa\utils\IOSUtils.class
+com\qa\utils\AndroidUtils.class
+com\qa\utils\ConfigUtil.class
+com\qa\utils\DataProviderClass.class
+com\qa\pages\ProductsPage.class
+com\qa\pages\AddToCartPage.class

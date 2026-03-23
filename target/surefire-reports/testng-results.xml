@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="13" passed="11" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-20T10:10:15 IST" name="Surefire suite" finished-at="2026-02-20T10:15:45 IST" duration-ms="329999">
+    <groups>
+      <group name="Login Tests">
+        <method signature="LoginTests.Method2(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.qa.tests.LoginTests@1cbbffcd]" name="Method2" class="com.qa.tests.LoginTests"/>
+        <method signature="LoginTests.Method3()[pri:2, instance:com.qa.tests.LoginTests@1cbbffcd]" name="Method3" class="com.qa.tests.LoginTests"/>
+      </group> <!-- Login Tests -->
+      <group name="Form Tests">
+        <method signature="LoginTests.Method1()[pri:0, instance:com.qa.tests.LoginTests@1cbbffcd]" name="Method1" class="com.qa.tests.LoginTests"/>
+      </group> <!-- Form Tests -->
+    </groups>
+    <test started-at="2026-02-20T10:10:15 IST" name="Surefire test" finished-at="2026-02-20T10:15:45 IST" duration-ms="329999">
+      <class name="com.qa.tests.LoginTests">
+        <test-method is-config="true" signature="ClassSetup()[pri:0, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:12:54 IST" name="ClassSetup" finished-at="2026-02-20T10:13:36 IST" duration-ms="41753" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassSetup -->
+        <test-method is-config="true" signature="TestSetup(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:13:36 IST" name="TestSetup" finished-at="2026-02-20T10:13:37 IST" duration-ms="353" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTests.Method1()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@6d7740f0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestSetup -->
+        <test-method signature="Method1()[pri:0, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:13:37 IST" name="Method1" description="Verify that the Form page contains below mentioned fields : -
+
+Labels: -
+&quot;Select the country where you want to shop&quot;
+&quot;Your Name&quot;
+&quot;Gender&quot;
+
+Textboxes:-
+&quot;First Name&quot; textbox
+&quot;Last Name&quot; textbox
+&quot;Email&quot; textbox
+&quot;Password&quot; textbox
+&quot;Confirm Password&quot; textbox
+
+Drop-downs:-
+Country 
+
+Gender radio boxes: -
+Male
+Female
+
+Buttons:-
+&quot;Let’s Shop&quot; button" finished-at="2026-02-20T10:13:43 IST" duration-ms="6725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method1 -->
+        <test-method is-config="true" signature="TestTeardowh()[pri:0, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:13:43 IST" name="TestTeardowh" finished-at="2026-02-20T10:13:43 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestTeardowh -->
+        <test-method is-config="true" signature="TestSetup(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:13:46 IST" name="TestSetup" finished-at="2026-02-20T10:13:47 IST" duration-ms="332" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTests.Method2(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@6d7740f0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestSetup -->
+        <test-method signature="Method2(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:13:47 IST" name="Method2" description="Verify that user lands on Products page provided user enters valid value and selection for all the required elements on Form page followed by click on Lets Go button" data-provider="TestData-LoginPage" finished-at="2026-02-20T10:13:58 IST" duration-ms="11214" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Amit]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Algeria]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Male]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method2 -->
+        <test-method is-config="true" signature="TestTeardowh()[pri:0, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:13:58 IST" name="TestTeardowh" finished-at="2026-02-20T10:13:58 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestTeardowh -->
+        <test-method is-config="true" signature="TestSetup(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:13:58 IST" name="TestSetup" finished-at="2026-02-20T10:13:58 IST" duration-ms="351" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTests.Method2(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@6d7740f0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestSetup -->
+        <test-method signature="Method2(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:13:58 IST" name="Method2" description="Verify that user lands on Products page provided user enters valid value and selection for all the required elements on Form page followed by click on Lets Go button" data-provider="TestData-LoginPage" finished-at="2026-02-20T10:14:28 IST" duration-ms="29647" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Vishal]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[China]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Female]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method2 -->
+        <test-method is-config="true" signature="TestTeardowh()[pri:0, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:14:28 IST" name="TestTeardowh" finished-at="2026-02-20T10:14:28 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestTeardowh -->
+        <test-method is-config="true" signature="TestSetup(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:14:28 IST" name="TestSetup" finished-at="2026-02-20T10:14:28 IST" duration-ms="496" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTests.Method3()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@6d7740f0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestSetup -->
+        <test-method signature="Method3()[pri:2, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:14:28 IST" name="Method3" description="Verify that system generates a validation message as below when clicking on Let’s Shop button without entering value in Name textbox &#039;Please enter your name&#039;." finished-at="2026-02-20T10:14:31 IST" duration-ms="2734" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+expected [Please enter your name1] but found [Please enter your name]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+expected [Please enter your name1] but found [Please enter your name]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at com.qa.tests.LoginTests.Method3(LoginTests.java:100)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method3 -->
+        <test-method is-config="true" signature="TestTeardowh()[pri:0, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:14:31 IST" name="TestTeardowh" finished-at="2026-02-20T10:14:31 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestTeardowh -->
+        <test-method is-config="true" signature="ClassTeardown()[pri:0, instance:com.qa.tests.LoginTests@1cbbffcd]" started-at="2026-02-20T10:14:31 IST" name="ClassTeardown" finished-at="2026-02-20T10:14:43 IST" duration-ms="11636" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassTeardown -->
+      </class> <!-- com.qa.tests.LoginTests -->
+      <class name="com.qa.tests.ProductTests">
+        <test-method is-config="true" signature="ClassSetup()[pri:0, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:14:43 IST" name="ClassSetup" finished-at="2026-02-20T10:15:06 IST" duration-ms="23250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassSetup -->
+        <test-method is-config="true" signature="TestMethodSetup()[pri:0, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:06 IST" name="TestMethodSetup" finished-at="2026-02-20T10:15:07 IST" duration-ms="513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodSetup -->
+        <test-method signature="Method1()[pri:1, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:07 IST" name="Method1" description="Verify that the Products page contains below mentioned fields and specifications : -
+
+Labels: -
+&quot;Air Jorden 4 Retro&quot;
+&quot;Air Jorden 1 Mid SE&quot;
+Price of Product1
+Price of Product2
+
+Buttons:-
+&quot;Add To cart&quot; button for Product1 and Product 2
+“Cart”
+“Cart Counter”" finished-at="2026-02-20T10:15:21 IST" duration-ms="14793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method1 -->
+        <test-method is-config="true" signature="TestMethodTeardowh()[pri:0, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:21 IST" name="TestMethodTeardowh" finished-at="2026-02-20T10:15:21 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodTeardowh -->
+        <test-method is-config="true" signature="TestMethodSetup()[pri:0, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:21 IST" name="TestMethodSetup" finished-at="2026-02-20T10:15:22 IST" duration-ms="224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodSetup -->
+        <test-method signature="Method2()[pri:2, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:22 IST" name="Method2" description="Verify that user gets should get the counter updated based on the product selection made" finished-at="2026-02-20T10:15:25 IST" duration-ms="3002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method2 -->
+        <test-method is-config="true" signature="TestMethodTeardowh()[pri:0, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:25 IST" name="TestMethodTeardowh" finished-at="2026-02-20T10:15:25 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodTeardowh -->
+        <test-method is-config="true" signature="TestMethodSetup()[pri:0, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:25 IST" name="TestMethodSetup" finished-at="2026-02-20T10:15:25 IST" duration-ms="215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodSetup -->
+        <test-method signature="Method3()[pri:3, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:25 IST" name="Method3" description="Verify that user should be able to proceed to cart page successfully provided user has selected certain products on Products page" finished-at="2026-02-20T10:15:30 IST" duration-ms="5072" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method3 -->
+        <test-method is-config="true" signature="TestMethodTeardowh()[pri:0, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:30 IST" name="TestMethodTeardowh" finished-at="2026-02-20T10:15:30 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodTeardowh -->
+        <test-method is-config="true" signature="TestMethodSetup()[pri:0, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:30 IST" name="TestMethodSetup" finished-at="2026-02-20T10:15:30 IST" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodSetup -->
+        <test-method signature="Method4()[pri:4, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:30 IST" name="Method4" description="Verify that user gets an error message as &quot;Please add some product at first&quot; provided proceeds to cart page without selecting any products on Products page" finished-at="2026-02-20T10:15:32 IST" duration-ms="2266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method4 -->
+        <test-method is-config="true" signature="TestMethodTeardowh()[pri:0, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:32 IST" name="TestMethodTeardowh" finished-at="2026-02-20T10:15:32 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodTeardowh -->
+        <test-method is-config="true" signature="ClassTeardown()[pri:0, instance:com.qa.tests.ProductTests@27ce24aa]" started-at="2026-02-20T10:15:32 IST" name="ClassTeardown" finished-at="2026-02-20T10:15:45 IST" duration-ms="12342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassTeardown -->
+      </class> <!-- com.qa.tests.ProductTests -->
+      <class name="com.qa.tests.AddToCartTests">
+        <test-method is-config="true" signature="SuiteSetup()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:10:14 IST" name="SuiteSetup" finished-at="2026-02-20T10:10:15 IST" duration-ms="625" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SuiteSetup -->
+        <test-method is-config="true" signature="ClassSetup()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:10:15 IST" name="ClassSetup" finished-at="2026-02-20T10:11:12 IST" duration-ms="57169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassSetup -->
+        <test-method is-config="true" signature="TestMethodSetup()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:11:12 IST" name="TestMethodSetup" finished-at="2026-02-20T10:11:12 IST" duration-ms="416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodSetup -->
+        <test-method signature="Method1()[pri:1, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:11:12 IST" name="Method1" description="Verify that user gets below mentioned labels/Fields on &quot;Cart&#039; webpage : -
+
+1- Cart label
+2- Checkbox with label as “Send me a e-mail on discounts related to selected products in future”
+3- Button with label as Visit to the website to complete the purchase
+4- Button with label as “Please read our terms and conditions”" finished-at="2026-02-20T10:11:44 IST" duration-ms="31812" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method1 -->
+        <test-method is-config="true" signature="TestMethodTeardown()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:11:44 IST" name="TestMethodTeardown" finished-at="2026-02-20T10:11:44 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodTeardown -->
+        <test-method is-config="true" signature="TestMethodSetup()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:11:44 IST" name="TestMethodSetup" finished-at="2026-02-20T10:11:45 IST" duration-ms="951" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodSetup -->
+        <test-method signature="Method2()[pri:2, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:11:45 IST" name="Method2" description="Verify that user gets all the selected products on Cart page as per the selection made on Products page" finished-at="2026-02-20T10:11:52 IST" duration-ms="7209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method2 -->
+        <test-method is-config="true" signature="TestMethodTeardown()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:11:52 IST" name="TestMethodTeardown" finished-at="2026-02-20T10:11:52 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodTeardown -->
+        <test-method is-config="true" signature="TestMethodSetup()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:11:52 IST" name="TestMethodSetup" finished-at="2026-02-20T10:11:53 IST" duration-ms="309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodSetup -->
+        <test-method signature="Method3()[pri:2, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:11:53 IST" name="Method3" description="Verify that Total Purchase Amount shows the summed up amount of all the selected products" finished-at="2026-02-20T10:11:59 IST" duration-ms="6694" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method3 -->
+        <test-method is-config="true" signature="TestMethodTeardown()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:11:59 IST" name="TestMethodTeardown" finished-at="2026-02-20T10:11:59 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodTeardown -->
+        <test-method is-config="true" signature="TestMethodSetup()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:11:59 IST" name="TestMethodSetup" finished-at="2026-02-20T10:12:00 IST" duration-ms="842" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodSetup -->
+        <test-method signature="Method4()[pri:3, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:12:00 IST" name="Method4" description="Verify that user gets popup with message as below with button to close the same &#039;Terms of Conditions&#039; provided user long presses the “Read our terms and condition” button. Additionally, user should be able to close the same on clicking the CLOSE button." finished-at="2026-02-20T10:12:11 IST" duration-ms="10417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method4 -->
+        <test-method is-config="true" signature="TestMethodTeardown()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:12:11 IST" name="TestMethodTeardown" finished-at="2026-02-20T10:12:11 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodTeardown -->
+        <test-method is-config="true" signature="TestMethodSetup()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:12:11 IST" name="TestMethodSetup" finished-at="2026-02-20T10:12:11 IST" duration-ms="613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodSetup -->
+        <test-method signature="Method5()[pri:4, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:12:11 IST" name="Method5" description="Verify that user lands on in-app browser with page url = google.co.in provided user clicks on Button with label as Visit to the website to complete the purchase" finished-at="2026-02-20T10:12:40 IST" duration-ms="28762" status="FAIL">
+          <exception class="io.appium.java_client.NoSuchContextException">
+            <message>
+              <![CDATA[No such context found.
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [efb729e8-0aa6-440f-b361-252741d35f84, switchToContext {name=WEBVIEW_com.androidsample.generalstore}]
+Capabilities {appium:app: C:\Users\razda\eclipse-work..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:chromedriverExecutable: C:\Users\chromedriver.exe, appium:databaseEnabled: false, appium:desired: {app: C:\Users\razda\eclipse-work..., automationName: UIAutomator2, chromedriverExecutable: C:\Users\chromedriver.exe, deviceName: Device1, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2220, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.75, appium:platformVersion: 16, appium:statBarHeight: 66, appium:takesScreenshot: true, appium:viewportRect: {height: 2154, left: 0, top: 66, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: efb729e8-0aa6-440f-b361-252741d35f84]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.appium.java_client.NoSuchContextException: No such context found.
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [efb729e8-0aa6-440f-b361-252741d35f84, switchToContext {name=WEBVIEW_com.androidsample.generalstore}]
+Capabilities {appium:app: C:\Users\razda\eclipse-work..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:chromedriverExecutable: C:\Users\chromedriver.exe, appium:databaseEnabled: false, appium:desired: {app: C:\Users\razda\eclipse-work..., automationName: UIAutomator2, chromedriverExecutable: C:\Users\chromedriver.exe, deviceName: Device1, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2220, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.75, appium:platformVersion: 16, appium:statBarHeight: 66, appium:takesScreenshot: true, appium:viewportRect: {height: 2154, left: 0, top: 66, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: efb729e8-0aa6-440f-b361-252741d35f84
+at io.appium.java_client.remote.SupportsContextSwitching.context(SupportsContextSwitching.java:47)
+at com.qa.tests.AddToCartTests.Method5(AddToCartTests.java:246)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.WebDriverException: No such context found.
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [efb729e8-0aa6-440f-b361-252741d35f84, switchToContext {name=WEBVIEW_com.androidsample.generalstore}]
+Capabilities {appium:app: C:\Users\razda\eclipse-work..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:chromedriverExecutable: C:\Users\chromedriver.exe, appium:databaseEnabled: false, appium:desired: {app: C:\Users\razda\eclipse-work..., automationName: UIAutomator2, chromedriverExecutable: C:\Users\chromedriver.exe, deviceName: Device1, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2220, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.75, appium:platformVersion: 16, appium:statBarHeight: 66, appium:takesScreenshot: true, appium:viewportRect: {height: 2154, left: 0, top: 66, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: efb729e8-0aa6-440f-b361-252741d35f84
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:678)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:225)
+at io.appium.java_client.remote.SupportsContextSwitching.context(SupportsContextSwitching.java:44)
+... 32 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.appium.java_client.NoSuchContextException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Method5 -->
+        <test-method is-config="true" signature="TestMethodTeardown()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:12:40 IST" name="TestMethodTeardown" finished-at="2026-02-20T10:12:40 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethodTeardown -->
+        <test-method is-config="true" signature="ClassTeardown()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:12:40 IST" name="ClassTeardown" finished-at="2026-02-20T10:12:54 IST" duration-ms="14343" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassTeardown -->
+        <test-method is-config="true" signature="AfterSetup()[pri:0, instance:com.qa.tests.AddToCartTests@15eb5ee5]" started-at="2026-02-20T10:15:45 IST" name="AfterSetup" finished-at="2026-02-20T10:15:50 IST" duration-ms="4557" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterSetup -->
+      </class> <!-- com.qa.tests.AddToCartTests -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

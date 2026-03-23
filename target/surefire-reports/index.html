@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Surefire_suite" class="navigator-link">
+              <span class="suite-name border-failed">Surefire suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Surefire_suite" class="navigator-link ">
+                    <span>[unset file name]</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Surefire_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Surefire_suite" class="navigator-link ">
+                    <span>2 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Surefire_suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Surefire_suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Surefire_suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Surefire_suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">13 methods, 2 failed,   11 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods failed suite-Surefire_suite"> (hide)</a> <!-- hide-methods failed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods failed suite-Surefire_suite"> (show)</a> <!-- show-methods failed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Surefire_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.LoginTests" class="method navigator-link" hash-for-method="Method3">Method3</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.AddToCartTests" class="method navigator-link" hash-for-method="Method5">Method5</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Surefire_suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods passed suite-Surefire_suite"> (hide)</a> <!-- hide-methods passed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods passed suite-Surefire_suite"> (show)</a> <!-- show-methods passed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Surefire_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.AddToCartTests" class="method navigator-link" hash-for-method="Method1">Method1</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.ProductTests" class="method navigator-link" hash-for-method="Method1">Method1</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.LoginTests" class="method navigator-link" hash-for-method="Method1">Method1</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.AddToCartTests" class="method navigator-link" hash-for-method="Method2">Method2</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.LoginTests" class="method navigator-link" hash-for-method="Method2(Vishal, China, Female)">Method2(Vishal, China, Female)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.LoginTests" class="method navigator-link" hash-for-method="Method2(Amit, Algeria, Male)">Method2(Amit, Algeria, Male)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.ProductTests" class="method navigator-link" hash-for-method="Method2">Method2</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.ProductTests" class="method navigator-link" hash-for-method="Method3">Method3</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.AddToCartTests" class="method navigator-link" hash-for-method="Method3">Method3</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.AddToCartTests" class="method navigator-link" hash-for-method="Method4">Method4</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.qa.tests.ProductTests" class="method navigator-link" hash-for-method="Method4">Method4</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Surefire_suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Surefire_suite" class="panel Surefire_suite">
+          <div class="suite-Surefire_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.qa.tests.LoginTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method3">
+                  </a> <!-- Method3 -->
+                  <span class="method-name">Method3</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	expected [Please enter your name1] but found [Please enter your name]
+	at com.qa.tests.LoginTests.Method3(LoginTests.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify that system generates a validation message as below when clicking on Let’s Shop button without entering value in Name textbox 'Please enter your name'.)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-failed -->
+          <div class="suite-Surefire_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.qa.tests.AddToCartTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method5">
+                  </a> <!-- Method5 -->
+                  <span class="method-name">Method5</span>
+                  <div class="stack-trace">io.appium.java_client.NoSuchContextException: No such context found.
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;23.0.1&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [efb729e8-0aa6-440f-b361-252741d35f84, switchToContext {name=WEBVIEW_com.androidsample.generalstore}]
+Capabilities {appium:app: C:\Users\razda\eclipse-work..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:chromedriverExecutable: C:\Users\chromedriver.exe, appium:databaseEnabled: false, appium:desired: {app: C:\Users\razda\eclipse-work..., automationName: UIAutomator2, chromedriverExecutable: C:\Users\chromedriver.exe, deviceName: Device1, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2220, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.75, appium:platformVersion: 16, appium:statBarHeight: 66, appium:takesScreenshot: true, appium:viewportRect: {height: 2154, left: 0, top: 66, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: efb729e8-0aa6-440f-b361-252741d35f84
+	at io.appium.java_client.remote.SupportsContextSwitching.context(SupportsContextSwitching.java:47)
+	at com.qa.tests.AddToCartTests.Method5(AddToCartTests.java:246)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+Caused by: org.openqa.selenium.WebDriverException: No such context found.
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;23.0.1&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [efb729e8-0aa6-440f-b361-252741d35f84, switchToContext {name=WEBVIEW_com.androidsample.generalstore}]
+Capabilities {appium:app: C:\Users\razda\eclipse-work..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:chromedriverExecutable: C:\Users\chromedriver.exe, appium:databaseEnabled: false, appium:desired: {app: C:\Users\razda\eclipse-work..., automationName: UIAutomator2, chromedriverExecutable: C:\Users\chromedriver.exe, deviceName: Device1, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2220, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.75, appium:platformVersion: 16, appium:statBarHeight: 66, appium:takesScreenshot: true, appium:viewportRect: {height: 2154, left: 0, top: 66, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: efb729e8-0aa6-440f-b361-252741d35f84
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:678)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:225)
+	at io.appium.java_client.remote.SupportsContextSwitching.context(SupportsContextSwitching.java:44)
+	... 32 more
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify that user lands on in-app browser with page url = google.co.in provided user clicks on Button with label as Visit to the website to complete the purchase)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-failed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qa.tests.LoginTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method1">
+                  </a> <!-- Method1 -->
+                  <span class="method-name">Method1</span>
+                  <em>
+(Verify that the Form page contains below mentioned fields : -
+
+Labels: -
+"Select the country where you want to shop"
+"Your Name"
+"Gender"
+
+Textboxes:-
+"First Name" textbox
+"Last Name" textbox
+"Email" textbox
+"Password" textbox
+"Confirm Password" textbox
+
+Drop-downs:-
+Country 
+
+Gender radio boxes: -
+Male
+Female
+
+Buttons:-
+"Let’s Shop" button)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method2(Vishal, China, Female)">
+                  </a> <!-- Method2(Vishal, China, Female) -->
+                  <span class="method-name">Method2</span>
+                  <span class="parameters">(Vishal,China,Female)</span>
+                  <em>
+(Verify that user lands on Products page provided user enters valid value and selection for all the required elements on Form page followed by click on Lets Go button)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method2(Amit, Algeria, Male)">
+                  </a> <!-- Method2(Amit, Algeria, Male) -->
+                  <span class="method-name">Method2</span>
+                  <span class="parameters">(Amit,Algeria,Male)</span>
+                  <em>
+(Verify that user lands on Products page provided user enters valid value and selection for all the required elements on Form page followed by click on Lets Go button)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qa.tests.AddToCartTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method1">
+                  </a> <!-- Method1 -->
+                  <span class="method-name">Method1</span>
+                  <em>
+(Verify that user gets below mentioned labels/Fields on "Cart' webpage : -
+
+1- Cart label
+2- Checkbox with label as “Send me a e-mail on discounts related to selected products in future”
+3- Button with label as Visit to the website to complete the purchase
+4- Button with label as “Please read our terms and conditions”)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method2">
+                  </a> <!-- Method2 -->
+                  <span class="method-name">Method2</span>
+                  <em>
+(Verify that user gets all the selected products on Cart page as per the selection made on Products page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method3">
+                  </a> <!-- Method3 -->
+                  <span class="method-name">Method3</span>
+                  <em>
+(Verify that Total Purchase Amount shows the summed up amount of all the selected products)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method4">
+                  </a> <!-- Method4 -->
+                  <span class="method-name">Method4</span>
+                  <em>
+(Verify that user gets popup with message as below with button to close the same 'Terms of Conditions' provided user long presses the “Read our terms and condition” button. Additionally, user should be able to close the same on clicking the CLOSE button.)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qa.tests.ProductTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method1">
+                  </a> <!-- Method1 -->
+                  <span class="method-name">Method1</span>
+                  <em>
+(Verify that the Products page contains below mentioned fields and specifications : -
+
+Labels: -
+"Air Jorden 4 Retro"
+"Air Jorden 1 Mid SE"
+Price of Product1
+Price of Product2
+
+Buttons:-
+"Add To cart" button for Product1 and Product 2
+“Cart”
+“Cart Counter”)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method2">
+                  </a> <!-- Method2 -->
+                  <span class="method-name">Method2</span>
+                  <em>
+(Verify that user gets should get the counter updated based on the product selection made)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method3">
+                  </a> <!-- Method3 -->
+                  <span class="method-name">Method3</span>
+                  <em>
+(Verify that user should be able to proceed to cart page successfully provided user has selected certain products on Products page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Method4">
+                  </a> <!-- Method4 -->
+                  <span class="method-name">Method4</span>
+                  <em>
+(Verify that user gets an error message as "Please add some product at first" provided proceeds to cart page without selecting any products on Products page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+        </div> <!-- panel Surefire_suite -->
+        <div panel-name="test-xml-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Surefire suite&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Surefire test&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.qa.tests.AddToCartTests&quot;/&gt;
+      &lt;class name=&quot;com.qa.tests.LoginTests&quot;/&gt;
+      &lt;class name=&quot;com.qa.tests.ProductTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Surefire test --&gt;
+&lt;/suite&gt; &lt;!-- Surefire suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Surefire test (3 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">Form Tests</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">Method1</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">Login Tests</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">Method2</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">Method3</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Surefire_suite');
+function tableData_Surefire_suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(13);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'Method1')
+data.setCell(0, 2, 'com.qa.tests.AddToCartTests')
+data.setCell(0, 3, 31812);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'Method2')
+data.setCell(1, 2, 'com.qa.tests.LoginTests')
+data.setCell(1, 3, 29647);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'Method5')
+data.setCell(2, 2, 'com.qa.tests.AddToCartTests')
+data.setCell(2, 3, 28762);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'Method1')
+data.setCell(3, 2, 'com.qa.tests.ProductTests')
+data.setCell(3, 3, 14793);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'Method2')
+data.setCell(4, 2, 'com.qa.tests.LoginTests')
+data.setCell(4, 3, 11214);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'Method4')
+data.setCell(5, 2, 'com.qa.tests.AddToCartTests')
+data.setCell(5, 3, 10417);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'Method2')
+data.setCell(6, 2, 'com.qa.tests.AddToCartTests')
+data.setCell(6, 3, 7209);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'Method1')
+data.setCell(7, 2, 'com.qa.tests.LoginTests')
+data.setCell(7, 3, 6725);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'Method3')
+data.setCell(8, 2, 'com.qa.tests.AddToCartTests')
+data.setCell(8, 3, 6694);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'Method3')
+data.setCell(9, 2, 'com.qa.tests.ProductTests')
+data.setCell(9, 3, 5072);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'Method2')
+data.setCell(10, 2, 'com.qa.tests.ProductTests')
+data.setCell(10, 3, 3002);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'Method3')
+data.setCell(11, 2, 'com.qa.tests.LoginTests')
+data.setCell(11, 3, 2734);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'Method4')
+data.setCell(12, 2, 'com.qa.tests.ProductTests')
+data.setCell(12, 3, 2266);
+window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 2 minutes</span>
+              <div id="times-div-Surefire_suite">
+              </div> <!-- times-div-Surefire_suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">4 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.qa.tests.LoginTests</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">AfterSetup</span>
+                <br/>
+                <span class="ignored-method-name">SuiteSetup</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.qa.tests.ProductTests</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">AfterSetup</span>
+                <br/>
+                <span class="ignored-method-name">SuiteSetup</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qa.tests.AddToCartTests</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">SuiteSetup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="configuration-class before">
+                <span class="method-name">ClassSetup</span>
+                <span class="method-start">676 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">TestMethodSetup</span>
+                <span class="method-start">57885 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Method1</span>
+                <span class="method-start">58303 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestMethodTeardown</span>
+                <span class="method-start">90123 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">TestMethodSetup</span>
+                <span class="method-start">90132 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Method2</span>
+                <span class="method-start">91083 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestMethodTeardown</span>
+                <span class="method-start">98293 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">TestMethodSetup</span>
+                <span class="method-start">98297 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Method3</span>
+                <span class="method-start">98609 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestMethodTeardown</span>
+                <span class="method-start">105306 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">TestMethodSetup</span>
+                <span class="method-start">105312 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Method4</span>
+                <span class="method-start">106159 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestMethodTeardown</span>
+                <span class="method-start">116579 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">TestMethodSetup</span>
+                <span class="method-start">116582 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">Method5</span>
+                <span class="method-start">117196 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestMethodTeardown</span>
+                <span class="method-start">145978 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">ClassTeardown</span>
+                <span class="method-start">145987 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qa.tests.LoginTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">ClassSetup</span>
+                <span class="method-start">160331 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">TestSetup(public void com.qa.tests.LoginTests.Method1(), org.testng.TestRunner@6d7740f0)</span>
+                <span class="method-start">202089 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Method1</span>
+                <span class="method-start">202443 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestTeardowh</span>
+                <span class="method-start">209169 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">TestSetup(public void com.qa.tests.LoginTests.Method2(java.lang.String,java.lang.String,java.lang.String), org...)</span>
+                <span class="method-start">212322 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Method2(Amit, Algeria, Male)</span>
+                <span class="method-start">212654 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestTeardowh</span>
+                <span class="method-start">223870 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">TestSetup(public void com.qa.tests.LoginTests.Method2(java.lang.String,java.lang.String,java.lang.String), org...)</span>
+                <span class="method-start">223872 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Method2(Vishal, China, Female)</span>
+                <span class="method-start">224224 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestTeardowh</span>
+                <span class="method-start">253872 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">TestSetup(public void com.qa.tests.LoginTests.Method3(), org.testng.TestRunner@6d7740f0)</span>
+                <span class="method-start">253874 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">Method3</span>
+                <span class="method-start">254371 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestTeardowh</span>
+                <span class="method-start">257107 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">ClassTeardown</span>
+                <span class="method-start">257108 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qa.tests.ProductTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">ClassSetup</span>
+                <span class="method-start">268745 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">TestMethodSetup</span>
+                <span class="method-start">291998 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Method1</span>
+                <span class="method-start">292512 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestMethodTeardowh</span>
+                <span class="method-start">307306 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">TestMethodSetup</span>
+                <span class="method-start">307308 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Method2</span>
+                <span class="method-start">307533 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestMethodTeardowh</span>
+                <span class="method-start">310536 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">TestMethodSetup</span>
+                <span class="method-start">310538 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Method3</span>
+                <span class="method-start">310753 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestMethodTeardowh</span>
+                <span class="method-start">315826 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">TestMethodSetup</span>
+                <span class="method-start">315827 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Method4</span>
+                <span class="method-start">316017 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">TestMethodTeardowh</span>
+                <span class="method-start">318283 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">ClassTeardown</span>
+                <span class="method-start">318284 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qa.tests.AddToCartTests</div> <!-- chronological-class-name -->
+              <div class="configuration-suite after">
+                <span class="method-name">AfterSetup</span>
+                <span class="method-start">330854 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
